@@ -1,0 +1,74 @@
+[
+    {
+        "city": "Amarildo Farm",
+        "temp": 39.3,
+        "humidity": 66,
+        "description": "dados simulados (mock)",
+        "score": 40,
+        "level": "MÉDIO"
+    },
+    {
+        "city": "Paulinea",
+        "temp": 36.2,
+        "humidity": 42,
+        "description": "dados simulados (mock)",
+        "score": 40,
+        "level": "MÉDIO"
+    },
+    {
+        "city": "MogiGuacu",
+        "temp": 18.2,
+        "humidity": 91,
+        "description": "dados simulados (mock)",
+        "score": 30,
+        "level": "BAIXO"
+    },
+    {
+        "city": "santos",
+        "temp": 30.3,
+        "humidity": 31,
+        "description": "dados simulados (mock)",
+        "score": 20,
+        "level": "BAIXO"
+    },
+    {
+        "city": "Maua Fazendinha",
+        "temp": 34.6,
+        "humidity": 31,
+        "description": "dados simulados (mock)",
+        "score": 20,
+        "level": "BAIXO"
+    },
+    {
+        "city": "Murilo Farm",
+        "temp": 20.6,
+        "humidity": 68,
+        "description": "dados simulados (mock)",
+        "score": 0,
+        "level": "BAIXO"
+    },
+    {
+        "city": "Zildete Farm",
+        "temp": 20.1,
+        "humidity": 44,
+        "description": "dados simulados (mock)",
+        "score": 0,
+        "level": "BAIXO"
+    },
+    {
+        "city": "FiapFarm",
+        "temp": 24.4,
+        "humidity": 83,
+        "description": "dados simulados (mock)",
+        "score": 0,
+        "level": "BAIXO"
+    },
+    {
+        "city": "Joao",
+        "temp": 16.5,
+        "humidity": 34,
+        "description": "dados simulados (mock)",
+        "score": 0,
+        "level": "BAIXO"
+    }
+]
